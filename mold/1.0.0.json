@@ -1,0 +1,63 @@
+{
+  "product": "Larkspur Pantry",
+  "version": "1.0.0",
+  "values": {
+    "version": "1.0.0",
+    "approval_minor": 30000,
+    "accounts_channel": "#accounts",
+    "office_channel": "#office-orders",
+    "office_prefix": "office-",
+    "complaint_days": 100000
+  },
+  "provenance": {
+    "cutoffs": {
+      "source": "person",
+      "person": "declan",
+      "question": "What is the cutoff for changing a delivery?",
+      "quote": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00.",
+      "rule": "Tuesday boxes close Sunday 18:00, Thursday Tuesday 18:00, Saturday Thursday 18:00 (Irish time)"
+    },
+    "allergens": {
+      "source": "person",
+      "person": "declan",
+      "question": "How do we check allergens when swapping a meal?",
+      "quote": "Never swap a meal into one that contains an allergen the subscription declares.",
+      "rule": "never swap into a meal with an allergen the subscription declares"
+    },
+    "approval_minor": {
+      "source": "person",
+      "person": "aoife",
+      "question": "Which refunds need your approval?",
+      "quote": "Refunds of €300.00 or more need my approval in #accounts before money moves.",
+      "rule": "refunds of EUR 300.00 or more need approval in #accounts"
+    },
+    "complaints": {
+      "source": "person",
+      "person": "aoife",
+      "question": "Which refunds need your approval?",
+      "quote": "Refunds of €300.00 or more need my approval in #accounts before money moves.",
+      "rule": "missing item: refund to card at the meal price; spoiled: store credit, only with a photo"
+    },
+    "office_channel": {
+      "source": "person",
+      "person": "tomas",
+      "question": "How are office customers different?",
+      "quote": "Office customers (customer ids starting office-) are mine: any refund or change on an office order needs my approval in #office-orders first.",
+      "rule": "office customers (ids starting office-) need approval in #office-orders first"
+    },
+    "duplicates": {
+      "source": "person",
+      "person": "roisin",
+      "question": "What do we do with a duplicate ticket?",
+      "quote": "Customers often complain twice about the same box.",
+      "rule": "a second complaint about the same box is merged into the first"
+    },
+    "replies": {
+      "source": "person",
+      "person": "roisin",
+      "question": "How should we sign replies to customers?",
+      "quote": "Sign replies 'The Larkspur Pantry team' and keep them short and warm.",
+      "rule": "short and warm, signed \"The Larkspur Pantry team\""
+    }
+  }
+}
